@@ -1,0 +1,34 @@
+{
+  "name": "sticker-shock",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "bun test",
+    "factory:run": "bun run scripts/run-factory.ts",
+    "board:sync": "bun run scripts/board-pipeline.ts"
+  },
+  "dependencies": {
+    "@factory/droid-sdk": "^0.12.0",
+    "@openuidev/react-headless": "latest",
+    "@openuidev/react-lang": "^1.0.0",
+    "@openuidev/react-ui": "latest",
+    "@vercel/board": "^0.74.0",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.67",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22.15.29",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3"
+  }
+}

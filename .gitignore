@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+.submission-state.json
+*.log
+.DS_Store
+.vercel

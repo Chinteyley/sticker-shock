@@ -1,0 +1,360 @@
+{
+  "generatedAt": "2026-12-13T18:06:55.186Z",
+  "channel": "sticker-shock",
+  "boardUrl": "https://api.vercel.com/v1/messageboard/boards/brd_391182b3-3e32-487e-9c33-c0211ff0d331?teamId=team_RmTyTD3PBEgpL2ciiC5K6s9D",
+  "cases": {
+    "case-1-explosion": {
+      "caseId": "case-1-explosion",
+      "channel": "sticker-shock",
+      "taskId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1",
+      "boardUrl": "https://api.vercel.com/v1/messageboard/boards/brd_391182b3-3e32-487e-9c33-c0211ff0d331?teamId=team_RmTyTD3PBEgpL2ciiC5K6s9D",
+      "state": "completed",
+      "labels": [
+        "case=case-1-explosion",
+        "state=verified",
+        "audit=pass"
+      ],
+      "entries": [
+        {
+          "id": "ev-1797185146724-isoe",
+          "timestamp": "2026-12-13T18:05:46.724Z",
+          "actor": "chintey",
+          "role": "intake",
+          "action": "create",
+          "message": "[Case 1 — The Explosion] Rehearse pricing rule: Starter Flat ($29/mo) → $29/seat/mo across 1,000 accounts and produce verified migration pack.",
+          "labels": [
+            "stage=intake",
+            "case=case-1-explosion"
+          ],
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1"
+        },
+        {
+          "id": "ev-1797185149766-eme5",
+          "timestamp": "2026-12-13T18:05:49.766Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "claim",
+          "message": "Claimed task #msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1 under pricing-rule-compiler skill.",
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1"
+        },
+        {
+          "id": "ev-1797185150922-3s1e",
+          "timestamp": "2026-12-13T18:05:50.922Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "reply",
+          "message": "Blast-radius simulation complete (1,000 accounts, exact integer cents): 337 affected · 140 critical-shock receipts · MRR $83,164 → $161,406 (+$78,242/mo). Worst hit: Acme Ops (acct-0042) $29 → $1,827 (+6,200%).",
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_2"
+        },
+        {
+          "id": "ev-1797185154020-q1uc",
+          "timestamp": "2026-12-13T18:05:54.020Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "release",
+          "message": "Released lease -> handing off to migration-planner.",
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1"
+        },
+        {
+          "id": "ev-1797185155920-icac",
+          "timestamp": "2026-12-13T18:05:55.920Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "claim",
+          "message": "Claimed task #msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1 under migration-pack skill.",
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1"
+        },
+        {
+          "id": "ev-1797185157132-8l3j",
+          "timestamp": "2026-12-13T18:05:57.132Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "reply",
+          "message": "Manufactured verified migration pack: /artifacts/case-1-explosion-migration-plan.csv (1,000 rows), phased rollout waves (30/60/90d), customer email notices, and OpenUI Lang inspection workspace (ShockSpotlightCard + ReceiptWall + MigrationSlider).",
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_3"
+        },
+        {
+          "id": "ev-1797185160594-94ge",
+          "timestamp": "2026-12-13T18:06:00.594Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "release",
+          "message": "Released lease -> handing raw ledger + artifacts to isolated read-only invoice-auditor.",
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1"
+        },
+        {
+          "id": "ev-1797185162564-i9dc",
+          "timestamp": "2026-12-13T18:06:02.564Z",
+          "actor": "invoice-auditor via chintey",
+          "role": "invoice-auditor",
+          "action": "claim",
+          "message": "Claimed task #msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1 as isolated read-only reviewer Droid (.factory/droids/invoice-auditor.md).",
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1"
+        },
+        {
+          "id": "ev-1797185165722-jrwm",
+          "timestamp": "2026-12-13T18:06:05.722Z",
+          "actor": "invoice-auditor via chintey",
+          "role": "invoice-auditor",
+          "action": "complete",
+          "message": "AUDIT PASS: VERIFIED · 1,000/1,000 invoices exact · 0 contract breaches · +$78,242/mo MRR delta. Verified at https://sticker-shock.vercel.app",
+          "labels": [
+            "state=verified",
+            "audit=pass"
+          ],
+          "boardMessageId": "msg_7f682494-a3c6-4f3d-bf4b-fb05129786cf_1"
+        }
+      ]
+    },
+    "case-2-credits": {
+      "caseId": "case-2-credits",
+      "channel": "sticker-shock",
+      "taskId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1",
+      "boardUrl": "https://api.vercel.com/v1/messageboard/boards/brd_391182b3-3e32-487e-9c33-c0211ff0d331?teamId=team_RmTyTD3PBEgpL2ciiC5K6s9D",
+      "state": "completed",
+      "labels": [
+        "case=case-2-credits",
+        "state=verified",
+        "audit=pass"
+      ],
+      "entries": [
+        {
+          "id": "ev-1797185167123-hqu5",
+          "timestamp": "2026-12-13T18:06:07.123Z",
+          "actor": "chintey",
+          "role": "intake",
+          "action": "create",
+          "message": "[Case 2 — The Surprise] Rehearse pricing rule: Included AI Credits: 10,000 → 2,000 ($4 / 1k overage) across 1,000 accounts and produce verified migration pack.",
+          "labels": [
+            "stage=intake",
+            "case=case-2-credits"
+          ],
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1"
+        },
+        {
+          "id": "ev-1797185170088-t5ep",
+          "timestamp": "2026-12-13T18:06:10.088Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "claim",
+          "message": "Claimed task #msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1 under pricing-rule-compiler skill.",
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1"
+        },
+        {
+          "id": "ev-1797185171213-ip5a",
+          "timestamp": "2026-12-13T18:06:11.213Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "reply",
+          "message": "Blast-radius simulation complete (1,000 accounts, exact integer cents): 572 affected · 0 critical-shock receipts · MRR $83,164 → $93,175.81 (+$10,011.81/mo). Worst hit: Meridian Systems #74 (acct-0955) $99 → $194.94 (+97%).",
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_2"
+        },
+        {
+          "id": "ev-1797185174352-5cdp",
+          "timestamp": "2026-12-13T18:06:14.352Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "release",
+          "message": "Released lease -> handing off to migration-planner.",
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1"
+        },
+        {
+          "id": "ev-1797185176286-aw1u",
+          "timestamp": "2026-12-13T18:06:16.286Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "claim",
+          "message": "Claimed task #msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1 under migration-pack skill.",
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1"
+        },
+        {
+          "id": "ev-1797185177442-f9u5",
+          "timestamp": "2026-12-13T18:06:17.442Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "reply",
+          "message": "Manufactured verified migration pack: /artifacts/case-2-credits-migration-plan.csv (1,000 rows), phased rollout waves (30/60/90d), customer email notices, and OpenUI Lang inspection workspace (CreditHistogram + ReceiptWall).",
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_3"
+        },
+        {
+          "id": "ev-1797185180581-c2o6",
+          "timestamp": "2026-12-13T18:06:20.581Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "release",
+          "message": "Released lease -> handing raw ledger + artifacts to isolated read-only invoice-auditor.",
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1"
+        },
+        {
+          "id": "ev-1797185182555-34nd",
+          "timestamp": "2026-12-13T18:06:22.555Z",
+          "actor": "invoice-auditor via chintey",
+          "role": "invoice-auditor",
+          "action": "claim",
+          "message": "Claimed task #msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1 as isolated read-only reviewer Droid (.factory/droids/invoice-auditor.md).",
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1"
+        },
+        {
+          "id": "ev-1797185185629-g4tg",
+          "timestamp": "2026-12-13T18:06:25.629Z",
+          "actor": "invoice-auditor via chintey",
+          "role": "invoice-auditor",
+          "action": "complete",
+          "message": "AUDIT PASS: VERIFIED · 1,000/1,000 invoices exact · 0 contract breaches · +$10,011.81/mo MRR delta. Verified at https://sticker-shock.vercel.app",
+          "labels": [
+            "state=verified",
+            "audit=pass"
+          ],
+          "boardMessageId": "msg_94e2e570-8814-4925-bdf6-7d3bd12d5fad_1"
+        }
+      ]
+    },
+    "case-3-contract-lock": {
+      "caseId": "case-3-contract-lock",
+      "channel": "sticker-shock",
+      "taskId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1",
+      "boardUrl": "https://api.vercel.com/v1/messageboard/boards/brd_391182b3-3e32-487e-9c33-c0211ff0d331?teamId=team_RmTyTD3PBEgpL2ciiC5K6s9D",
+      "state": "completed",
+      "labels": [
+        "case=case-3-contract-lock",
+        "state=verified",
+        "audit=pass",
+        "resolved-by=founder-owner"
+      ],
+      "entries": [
+        {
+          "id": "ev-1797185187355-4c85",
+          "timestamp": "2026-12-13T18:06:27.355Z",
+          "actor": "chintey",
+          "role": "intake",
+          "action": "create",
+          "message": "[Case 3 — The Intervention] Rehearse pricing rule: Global $49/seat/mo Reprice (Hits Enterprise Price Locks) across 1,000 accounts and produce verified migration pack.",
+          "labels": [
+            "stage=intake",
+            "case=case-3-contract-lock"
+          ],
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        },
+        {
+          "id": "ev-1797185190339-418m",
+          "timestamp": "2026-12-13T18:06:30.339Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "claim",
+          "message": "Claimed task #msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1 under pricing-rule-compiler skill.",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        },
+        {
+          "id": "ev-1797185191432-41t6",
+          "timestamp": "2026-12-13T18:06:31.432Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "reply",
+          "message": "Blast-radius simulation complete (1,000 accounts, exact integer cents): 1000 affected · 329 critical-shock receipts · MRR $83,164 → $408,366 (+$325,202/mo). Worst hit: Acme Ops (acct-0042) $29 → $3,087 (+10,545%). WARNING: 4 enterprise MSA price locks inside target scope.",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_2"
+        },
+        {
+          "id": "ev-1797185194609-rf5f",
+          "timestamp": "2026-12-13T18:06:34.609Z",
+          "actor": "pricing-analyst via chintey",
+          "role": "pricing-analyst",
+          "action": "release",
+          "message": "Released lease -> handing off to migration-planner.",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        },
+        {
+          "id": "ev-1797185196574-3f1c",
+          "timestamp": "2026-12-13T18:06:36.574Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "claim",
+          "message": "Claimed task #msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1 under migration-pack skill.",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        },
+        {
+          "id": "ev-1797185197705-7pah",
+          "timestamp": "2026-12-13T18:06:37.705Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "reply",
+          "message": "Manufactured verified migration pack: /artifacts/case-3-contract-lock-migration-plan.csv (1,000 rows), phased rollout waves (30/60/90d), customer email notices, and OpenUI Lang inspection workspace (ContractConflictGate + ReceiptWall).",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_3"
+        },
+        {
+          "id": "ev-1797185200897-a2jw",
+          "timestamp": "2026-12-13T18:06:40.897Z",
+          "actor": "migration-planner via chintey",
+          "role": "migration-planner",
+          "action": "release",
+          "message": "Released lease -> handing raw ledger + artifacts to isolated read-only invoice-auditor.",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        },
+        {
+          "id": "ev-1797185202927-6rei",
+          "timestamp": "2026-12-13T18:06:42.927Z",
+          "actor": "invoice-auditor via chintey",
+          "role": "invoice-auditor",
+          "action": "claim",
+          "message": "Claimed task #msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1 as isolated read-only reviewer Droid (.factory/droids/invoice-auditor.md).",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        },
+        {
+          "id": "ev-1797185204101-itkn",
+          "timestamp": "2026-12-13T18:06:44.101Z",
+          "actor": "invoice-auditor via chintey",
+          "role": "invoice-auditor",
+          "action": "reply",
+          "message": "AUDIT BLOCKED (NEEDS_HUMAN): 1,000/1,000 integer-cent invoices verified exact, BUT detected 4 active MSA price-lock breaches ($2,763/mo exposure): acct-0108 (Northstar Health, MSA-2026-04 §4.2): locked $1,490 vs proposed $2,352 (+$862/mo) | acct-0219 (Meridian Freight, MSA-2026-09 §3.1): locked $1,190 vs proposed $1,764 (+$574/mo) | acct-0412 (Kestrel Robotics, MSA-2026-11 §7.4): locked $1,750 vs proposed $2,646 (+$896/mo) | acct-0777 (Harborline Bio, MSA-2026-14 §5.1): locked $990 vs proposed $1,421 (+$431/mo). Holding task for owner decision in OpenUI ContractConflictGate.",
+          "labels": [
+            "state=needs-owner"
+          ],
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_4"
+        },
+        {
+          "id": "ev-1797185207111-686d",
+          "timestamp": "2026-12-13T18:06:47.111Z",
+          "actor": "invoice-auditor via chintey",
+          "role": "invoice-auditor",
+          "action": "block",
+          "message": "Blocked Board task for human owner approval (needs-owner).",
+          "labels": [
+            "state=needs-owner",
+            "audit=blocked"
+          ],
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        },
+        {
+          "id": "ev-1797185208275-z4le",
+          "timestamp": "2026-12-13T18:06:48.275Z",
+          "actor": "founder-owner via chintey",
+          "role": "founder-owner",
+          "action": "reply",
+          "message": "Owner Decision (via OpenUI ContractConflictGate): Option A — Grandfather all 4 locked MSA accounts at current contracted rates through renewal (MSA-2026-04 §4.2, 09 §3.1, 11 §7.4, 14 §5.1). Re-run invoice-auditor.",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_5"
+        },
+        {
+          "id": "ev-1797185209714-zhmx",
+          "timestamp": "2026-12-13T18:06:49.714Z",
+          "actor": "founder-owner via chintey",
+          "role": "founder-owner",
+          "action": "unblock",
+          "message": "Unblocked task #msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1 with approved grandfather policy.",
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        },
+        {
+          "id": "ev-1797185215186-66lm",
+          "timestamp": "2026-12-13T18:06:55.186Z",
+          "actor": "invoice-auditor via chintey",
+          "role": "invoice-auditor",
+          "action": "complete",
+          "message": "RE-AUDIT PASS: VERIFIED · 1,000/1,000 invoices exact · 0 contract breaches · +$322,439/mo MRR delta. All 4 locked MSA accounts grandfathered (0 violations). Ready to inspect at https://sticker-shock.vercel.app",
+          "labels": [
+            "state=verified",
+            "audit=pass"
+          ],
+          "boardMessageId": "msg_f70e9f14-0844-44e3-82ab-e05e5136e53e_1"
+        }
+      ]
+    }
+  }
+}

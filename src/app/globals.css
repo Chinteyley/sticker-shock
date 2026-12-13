@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "@openuidev/react-ui/styles/index.css";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #06070a;
+  color: #f8fafc;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
