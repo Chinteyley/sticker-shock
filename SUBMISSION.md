@@ -36,3 +36,8 @@ We built Sticker Shock for SaaS founders, finance, and billing teams who keep pu
 > built Sticker Shock tonight for Sleigh the Backlog — a pricing migration factory on @vercel Board + @FactoryAI Droids + OpenUI that rehearses pricing changes across 1,000 accounts, catches MSA price-lock breaches before anyone gets billed, and waits for a human to grandfather locked contracts.
 >
 > try it live (no login): https://sticker-shock-eta.vercel.app
+
+## Submission Confirmation
+- **Submitted:** 2026-12-14T01:12:16Z (before 8:45 AM ICT / 5:45 PM PST cutoff)
+- **Vercel Community Showcase:** https://sticker-shock-eta.vercel.app
+- **Confirmation Screenshot:** `/Users/chintey/Code/sticker-shock/captures/submission-confirmed.png`
