@@ -39,5 +39,5 @@ We built Sticker Shock for SaaS founders, finance, and billing teams who keep pu
 
 ## Submission Confirmation
 - **Submitted:** 2026-12-14T01:12:16Z (before 8:45 AM ICT / 5:45 PM PST cutoff)
-- **Vercel Community Showcase:** https://sticker-shock-eta.vercel.app
+- **Vercel Community Showcase:** https://community.vercel.com/hackathons/sleigh-the-backlog/showcase
 - **Confirmation Screenshot:** `/Users/chintey/Code/sticker-shock/captures/submission-confirmed.png`
