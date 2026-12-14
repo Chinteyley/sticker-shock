@@ -3,7 +3,7 @@
 - **Project Name:** Sticker Shock
 - **Roster:** Chintey (Solo)
 - **Live Signed-Out URL:** https://sticker-shock-eta.vercel.app
-- **Unlisted YouTube Walkthrough (1:04, verified signed out):** https://www.youtube.com/watch?v=etJib64iJss
+- **Unlisted YouTube Walkthrough (1:04, verified signed out):** https://www.youtube.com/watch?v=zMj0-cUT7Gw
 - **GitHub Repository:** https://github.com/Chinteyley/sticker-shock
 - **Submission Portal:** https://community.vercel.com/hackathons/sleigh-the-backlog/submit
 - **Deadline:** Dec 13 5:45 PM PST / **Dec 14 8:45 AM ICT (UTC+7)**
